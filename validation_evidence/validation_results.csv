@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,160 records loaded,160 records loaded,PASS,Original CSV loaded successfully
+T02,Missing or empty input,Missing file detected,Missing file detected,PASS,Missing file correctly identified
+T03,Constraint violation,Negative tenure detected,Negative tenure detected,PASS,Temporary value -5 detected
